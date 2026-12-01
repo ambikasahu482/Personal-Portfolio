@@ -43,31 +43,29 @@ const About = () => {
             deliver seamless user experiences and efficient solutions.
           </p>
           {/* Resume Button */}
-          <a
-            href="https://drive.google.com/file/d/1pEBRGdhu_FnFijnp42apzfHUGw3_STo7/view?usp=drive_link"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
-            style={{
-              background: " linear-gradient(824deg, #08d3f7, #004aad)",
-              boxShadow: "0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec",
-            }}
-          >
-            DOWNLOAD CV
-          </a>
-          {/* Certificate Button */}
-          <a
-            href="https://drive.google.com/file/d/10aXqlde6MEdtY1Y1sGAWSgumXG5TyVLV/view?usp=drive_link"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
-            style={{
-              background: " linear-gradient(824deg, #08d3f7, #004aad)",
-              boxShadow: "0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec",
-            }}
-          >
-            SHOW CERFICATE
-          </a>
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mt-5 w-full">
+
+  {/* Download CV Button */}
+  <a
+    href="https://drive.google.com/file/d/1pEBRGdhu_FnFijnp42apzfHUGw3_STo7/view?usp=drive_link"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full sm:w-auto text-center inline-block text-white py-3 px-6 sm:px-8 rounded-full text-base sm:text-lg font-bold transition-all duration-300 transform hover:scale-105 bg-gradient-to-r from-cyan-400 to-blue-700 shadow-[0_0_20px_#8245ec] hover:shadow-[0_0_30px_#8245ec]"
+  >
+    DOWNLOAD CV
+  </a>
+
+  {/* Certificate Button */}
+  <a
+    href="https://drive.google.com/file/d/10aXqlde6MEdtY1Y1sGAWSgumXG5TyVLV/view?usp=drive_link"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full sm:w-auto text-center inline-block text-white py-3 px-6 sm:px-8 rounded-full text-base sm:text-lg font-bold transition-all duration-300 transform hover:scale-105 bg-gradient-to-r from-cyan-400 to-blue-700 shadow-[0_0_20px_#8245ec] hover:shadow-[0_0_30px_#8245ec]"
+  >
+    SHOW CERTIFICATE
+  </a>
+
+</div>
         </div>
         {/* Right Side */}
         <div className="md:w-1/2 flex justify-center md:justify-end h-64 w-64  items-start">
