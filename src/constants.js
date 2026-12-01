@@ -25,8 +25,8 @@ import highLogo from './assets/education_logo/high_logo.png';
 // Project Section Logo's
 import ebayLogo from './assets/work_logo/ebay.png';
 import skywingsLogo from './assets/work_logo/skywings.png';
-import coutryLogo from './assets/work_logo/country.jpg';
-import learningLogo from './assets/work_logo/learn_section.png';
+// import coutryLogo from './assets/work_logo/country.jpg';
+// import learningLogo from './assets/work_logo/learn_section.png';
 import heritage from './assets/work_logo/heritage.png';
 import indiatemple from './assets/work_logo/indiatemple.jpg';
 import enterskill from './assets/work_logo/enterskill.jpg';
@@ -120,20 +120,20 @@ export const projects = [
   },
   {
     id: 2,
-    title: "Countries API ",
+    title: "E-Commerce Platform",
     description:
-    "Complete Responsive Quiz Feature  website built using HTML, CSS, and JavaScript",
-    image: coutryLogo,
-    tags: [ "HTML", "CSS", "JavaScript","Rest API"],
-    github: "https://github.com/ambikasahu482/country-api",
-    webapp: "https://amcountry.netlify.app/",
+    "Responsive online shopping website with interactive UI, product listings, and REST API integration.",
+    image: ebayLogo,
+    tags: [ "HTML", "CSS", "JavaScript","Rest API","React"],
+    github: "https://github.com/ambikasahu482/ebay-frontend-web",
+    webapp: "https://amtrends.netlify.app/",
   },
  
   {
     id: 3,
     title: "Heritage Learning Hub ",
     description:
-    "Complete Responsive Heritage Learning Hub  website built using HTML, CSS, and JavaScript",
+    "Responsive educational platform promoting Indian heritage, culture, and traditional learning.",
     image: heritage,
     tags: [ "HTML", "CSS", "JavaScript","Rest API" ,"React","Tailwind Css"],
     github: "https://github.com/ambikasahu482/Learning-Hub",
@@ -143,7 +143,7 @@ export const projects = [
     id: 4,
     title: "Enter Skill Hub ",
     description:
-    "Complete Responsive EnterSkill Hub  website built using HTML, CSS, and JavaScript tailwind And React",
+    "Responsive skill development platform designed to help users explore learning resources and improve their technical skills.",
     image: enterskill,
     tags: [ "HTML", "CSS", "JavaScript","Rest API" ,"React","Tailwind Css"],
     github: "https://github.com/ambikasahu482/EnterSkillHub",
@@ -151,9 +151,9 @@ export const projects = [
   },
  {
     id: 5,
-    title: "Inida Temple Pilgrimage ",
+    title: "India Temple Pilgrimage ",
     description:
-    "Complete Responsive india temple pilgrimage   website built using HTML, CSS, and JavaScript and tailwind css and react",
+    "Responsive website showcasing famous Indian temples, pilgrimage destinations, and cultural heritage.",
     image: indiatemple,
     tags: [ "HTML", "CSS", "JavaScript","Rest API" ,"React","Tailwind Css"],
     github: "https://github.com/ambikasahu482/Heritage",
