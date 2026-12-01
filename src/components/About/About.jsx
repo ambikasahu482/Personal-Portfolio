@@ -44,7 +44,7 @@ const About = () => {
           </p>
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/1Efw6sCQkTE-ezniitvsJVdBC-yxZSZa_/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1pEBRGdhu_FnFijnp42apzfHUGw3_STo7/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
@@ -54,6 +54,19 @@ const About = () => {
             }}
           >
             DOWNLOAD CV
+          </a>
+          {/* Certificate Button */}
+          <a
+            href="https://drive.google.com/file/d/10aXqlde6MEdtY1Y1sGAWSgumXG5TyVLV/view?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
+            style={{
+              background: " linear-gradient(824deg, #08d3f7, #004aad)",
+              boxShadow: "0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec",
+            }}
+          >
+            SHOW CERFICATE
           </a>
         </div>
         {/* Right Side */}

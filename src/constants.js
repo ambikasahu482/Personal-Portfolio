@@ -27,6 +27,12 @@ import ebayLogo from './assets/work_logo/ebay.png';
 import skywingsLogo from './assets/work_logo/skywings.png';
 import coutryLogo from './assets/work_logo/country.jpg';
 import learningLogo from './assets/work_logo/learn_section.png';
+import heritage from './assets/work_logo/heritage.png';
+import indiatemple from './assets/work_logo/indiatemple.jpg';
+import enterskill from './assets/work_logo/enterskill.jpg';
+
+
+
 
 
 export const SkillsInfo = [
@@ -101,26 +107,7 @@ export const education = [
 ];
 
 export const projects = [
-  {
-    id: 0,
-    title: "E-commerce Online Shopping",
-    description:
-      "A powerful and user-friendly React.js application designed to explore and showcase how a user can shop from eBay while sitting at home. In this app, each person can select their favorite clothes and place an order. It is an essential tool for both developers and recruiters.",
-    image: ebayLogo,
-    tags: [ "CSS","Tailwind CSS", "React JS", "API"],
-    github: "https://github.com/ambikasahu482/ebay-frontend-web",
-    webapp: "https://amtrends.netlify.app/",
-  },
-   {
-    id: 3,
-    title: "E-Learning Web",
-    description:
-    "Complete Responsive E-learning Education Website using ReactJS +Tailwind CSS + Framer-motion",
-    image: learningLogo,
-    tags: ["React JS", "Tailwind CSS","Framer-motion","EmailJS"],
-    github: "https://github.com/ambikasahu482/e-learning",
-    webapp: "https://amlearning.netlify.app/",
-  },
+   
   {
     id: 1,
     title: "skywings travel",
@@ -142,4 +129,36 @@ export const projects = [
     webapp: "https://amcountry.netlify.app/",
   },
  
+  {
+    id: 3,
+    title: "Heritage Learning Hub ",
+    description:
+    "Complete Responsive Heritage Learning Hub  website built using HTML, CSS, and JavaScript",
+    image: heritage,
+    tags: [ "HTML", "CSS", "JavaScript","Rest API" ,"React","Tailwind Css"],
+    github: "https://github.com/ambikasahu482/Learning-Hub",
+    webapp: "https://heritage-learning.netlify.app/",
+  },
+ {
+    id: 4,
+    title: "Enter Skill Hub ",
+    description:
+    "Complete Responsive EnterSkill Hub  website built using HTML, CSS, and JavaScript tailwind And React",
+    image: enterskill,
+    tags: [ "HTML", "CSS", "JavaScript","Rest API" ,"React","Tailwind Css"],
+    github: "https://github.com/ambikasahu482/EnterSkillHub",
+    webapp: "https://enterskillhub.netlify.app/",
+  },
+ {
+    id: 5,
+    title: "Inida Temple Pilgrimage ",
+    description:
+    "Complete Responsive india temple pilgrimage   website built using HTML, CSS, and JavaScript and tailwind css and react",
+    image: indiatemple,
+    tags: [ "HTML", "CSS", "JavaScript","Rest API" ,"React","Tailwind Css"],
+    github: "https://github.com/ambikasahu482/Heritage",
+    webapp: "https://touristsattraction.netlify.app/",
+  },
+ 
 ];  
+
